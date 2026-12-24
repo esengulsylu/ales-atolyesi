@@ -72,6 +72,6 @@ dialog{border:0;padding:0;margin:0 0 0 auto;width:min(480px,100vw);max-width:non
 .foot{border-top:1px solid var(--line);background:var(--card);padding:10px 12px calc(10px + var(--safe))}.chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:10px}.chips button{flex:none;border:2px solid var(--line);background:none;border-radius:16px;min-height:44px;padding:6px 14px;font:600 15px "Baloo 2",sans-serif}
 .say2{display:grid;grid-template-columns:1fr auto auto;gap:8px;align-items:end}.say2 textarea,textarea.io{font-size:16px;background:var(--bg);border:2px solid var(--line);border-radius:18px;padding:10px 14px;min-height:48px;max-height:140px;resize:none;width:100%}
 </style>
-<script>window.KURULU=1;if("serviceWorker" in navigator)navigator.serviceWorker.register("sw.js").catch(()=>{})</script><script src="katex.min.js"></script>
+<script>window.KURULU=1;if("serviceWorker" in navigator){const e=navigator.serviceWorker.controller;navigator.serviceWorker.register("sw.js").catch(()=>{});navigator.serviceWorker.addEventListener("controllerchange",()=>{if(e)location.reload()})}</script><script src="katex.min.js"></script>
 <script src="sekil.js"></script><script src="cizim.js"></script><script src="gir.js"></script>
 </body></html>

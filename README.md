@@ -1,3 +1,3 @@
 # ALES atölyesi
 
-Kişisel çalışma uygulaması. İçerik şifrelidir, giriş kodu gerekir.
+Kişisel çalışma uygulaması. İçerik kilitlidir.
