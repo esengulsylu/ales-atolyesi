@@ -1,0 +1,8 @@
+@font-face{font-family:'Atkinson Hyperlegible Next';font-weight:400;font-display:swap;src:url(fonts/atkinson-hyperlegible-next-latin-400-normal.woff2) format('woff2');unicode-range:U+0-FF,U+131,U+2000-206F,U+2212}
+@font-face{font-family:'Atkinson Hyperlegible Next';font-weight:400;font-display:swap;src:url(fonts/atkinson-hyperlegible-next-latin-ext-400-normal.woff2) format('woff2');unicode-range:U+100-130,U+132-24F,U+20A0-20CF}
+@font-face{font-family:'Atkinson Hyperlegible Next';font-weight:700;font-display:swap;src:url(fonts/atkinson-hyperlegible-next-latin-700-normal.woff2) format('woff2');unicode-range:U+0-FF,U+131,U+2000-206F,U+2212}
+@font-face{font-family:'Atkinson Hyperlegible Next';font-weight:700;font-display:swap;src:url(fonts/atkinson-hyperlegible-next-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+100-130,U+132-24F,U+20A0-20CF}
+@font-face{font-family:'Baloo 2';font-weight:600;font-display:swap;src:url(fonts/baloo-2-latin-600-normal.woff2) format('woff2');unicode-range:U+0-FF,U+131,U+2000-206F,U+2212}
+@font-face{font-family:'Baloo 2';font-weight:600;font-display:swap;src:url(fonts/baloo-2-latin-ext-600-normal.woff2) format('woff2');unicode-range:U+100-130,U+132-24F,U+20A0-20CF}
+@font-face{font-family:'Baloo 2';font-weight:800;font-display:swap;src:url(fonts/baloo-2-latin-800-normal.woff2) format('woff2');unicode-range:U+0-FF,U+131,U+2000-206F,U+2212}
+@font-face{font-family:'Baloo 2';font-weight:800;font-display:swap;src:url(fonts/baloo-2-latin-ext-800-normal.woff2) format('woff2');unicode-range:U+100-130,U+132-24F,U+20A0-20CF}
